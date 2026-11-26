@@ -19,7 +19,17 @@ class DestinationService:
 
     def update(self, destination_id, destination):
         self.validate(destination)
+        current = self.find_by_id(destination_id)
+        if not current or not current[-1]:
+            raise ValueError("Destino no disponible")
         return self.dao.update(destination_id, destination)
 
     def deactivate(self, destination_id):
+        if destination_id <= 0:
+            raise ValueError("ID inválido")
         return self.dao.deactivate(destination_id)
+
+    def find_by_id(self, destination_id):
+        if destination_id <= 0:
+            raise ValueError('ID inválido')
+        return self.dao.find_by_id(destination_id)

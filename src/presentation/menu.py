@@ -1,28 +1,59 @@
 from src.domain.destination import Destination
 
+
 def read_destination():
-    return Destination(input("Nombre: ").strip(), input("País: ").strip(), input("Descripción: ").strip(), int(input("Costo: ")))
+    name = input('Nombre: ').strip()
+    country = input('País: ').strip()
+    description = input('Descripción: ').strip()
+    cost = int(input('Costo base: '))
+    return Destination(name, country, description, cost)
+
+
+def show_destination(row):
+    print(f'ID: {row[0]} | Nombre: {row[1]} | País: {row[2]}')
+    print(f'Descripción: {row[3]} | Costo: {row[4]} | Estado: {"Activo" if row[5] else "Inactivo"}')
+
 
 def menu(service):
     while True:
-        print("\n1. Registrar destino\n2. Listar destinos\n3. Modificar destino\n4. Retirar destino\n0. Salir")
-        option = input("Opción: ")
+        print('\n=== GESTIÓN DE DESTINOS ===')
+        print('1. Registrar destino\n2. Listar destinos\n3. Buscar destino\n4. Modificar destino\n5. Retirar destino\n0. Salir')
+        option = input('Opción: ').strip()
         try:
-            if option == "0":
+            if option == '0':
                 break
-            if option == "1":
+            elif option == '1':
                 service.create(read_destination())
-                print("Destino registrado")
-            elif option == "2":
-                for row in service.list_all():
-                    print(*row[:-1], "Activo" if row[-1] else "Inactivo", sep=" | ")
-            elif option == "3":
-                result = service.update(int(input("ID: ")), read_destination())
-                print("Destino actualizado" if result else "Sin cambios")
-            elif option == "4":
-                result = service.deactivate(int(input("ID: ")))
-                print("Destino retirado" if result else "Destino no disponible")
+                print('Destino registrado correctamente')
+            elif option == '2':
+                rows = service.list_all()
+                if not rows:
+                    print('No hay destinos registrados')
+                for row in rows:
+                    show_destination(row)
+            elif option == '3':
+                row = service.find_by_id(int(input('ID: ')))
+                if row:
+                    show_destination(row)
+                else:
+                    print('Destino no encontrado')
+            elif option == '4':
+                destination_id = int(input('ID: '))
+                row = service.find_by_id(destination_id)
+                if not row or not row[-1]:
+                    print('Destino no disponible')
+                    continue
+                show_destination(row)
+                result = service.update(destination_id, read_destination())
+                print('Destino actualizado' if result else 'Sin cambios')
+            elif option == '5':
+                destination_id = int(input('ID: '))
+                if input('¿Retirar destino? (s/n): ').strip().lower() == 's':
+                    result = service.deactivate(destination_id)
+                    print('Destino retirado' if result else 'Destino no disponible')
             else:
-                print("Opción inválida")
-        except Exception as error:
-            print("Error:", error)
+                print('Opción inválida')
+        except ValueError as error:
+            print('Datos inválidos:', error)
+        except Exception:
+            print('No se pudo completar la operación')
