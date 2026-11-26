@@ -1,0 +1,129 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Use Cases" id="0">
+    <mxGraphModel dx="1992" dy="1094" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;verticalAlign=top;fontStyle=1;spacingTop=10;" value="Viajes Aventura" vertex="1">
+          <mxGeometry height="1050" width="1010" x="245" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Administrator" vertex="1">
+          <mxGeometry height="90" width="60" x="55" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Client" vertex="1">
+          <mxGeometry height="90" width="60" x="1380" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="a0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Register destination" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Update destination" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Retire destination" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="List destinations" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="382" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Create package" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Define itinerary" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Calculate package cost" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Schedule departure" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Update passenger progress" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="852" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Consult passengers" vertex="1">
+          <mxGeometry height="60" width="245" x="320" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="b0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Sign in" vertex="1">
+          <mxGeometry height="60" width="245" x="935" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Register account" vertex="1">
+          <mxGeometry height="60" width="245" x="935" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Consult package availability" vertex="1">
+          <mxGeometry height="60" width="245" x="935" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Make reservation" vertex="1">
+          <mxGeometry height="60" width="245" x="935" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Consult reservation history" vertex="1">
+          <mxGeometry height="60" width="245" x="935" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="ea0" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea1" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea2" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea3" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea4" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea5" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea6" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea7" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea8" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea9" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="a9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb0" edge="1" parent="1" source="client" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="b0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb1" edge="1" parent="1" source="client" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="b1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb2" edge="1" parent="1" source="client" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="b2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb3" edge="1" parent="1" source="client" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="b3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb4" edge="1" parent="1" source="client" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="b4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="login" edge="1" parent="1" source="admin" style="html=1;strokeColor=#000000;endArrow=none;edgeStyle=none;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=0;" target="b0" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="85" y="65" />
+              <mxPoint x="1057" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="capacity" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Check available seats" vertex="1">
+          <mxGeometry height="60" width="210" x="660" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="passengers" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Register passengers" vertex="1">
+          <mxGeometry height="60" width="210" x="660" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_capacity" edge="1" parent="1" source="b3" style="html=1;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;edgeStyle=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="capacity" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_passengers" edge="1" parent="1" source="b3" style="html=1;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;edgeStyle=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="passengers" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
